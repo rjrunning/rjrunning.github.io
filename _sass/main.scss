@@ -283,29 +283,36 @@ header.masthead {
 /* ---------- Homepage ---------- */
 
 .home-hero {
-  position: relative;
   display: flex;
-  align-items: center;
-  min-height: calc(100vh - 58px);
-  margin: 0;
-  padding: clamp(5rem, 10vw, 9rem) clamp(1.25rem, 7vw, 7rem);
-  background-repeat: no-repeat;
-  background-position: center;
-  background-size: cover;
+  min-height: max(34rem, calc(100svh - 58px));
+  padding: clamp(1.25rem, 4vh, 3rem) clamp(1rem, 5vw, 6rem);
+  background: center 43% / cover no-repeat;
 }
 
 .home-hero__content {
-  width: min(680px, 100%);
+  display: flex;
+  flex-direction: column;
+  width: 100%;
 }
 
 .home-hero__eyebrow {
   @extend .section-kicker;
+  margin-bottom: 0.6rem;
+  font-size: clamp(0.65rem, 2.6vw, 0.78rem);
+}
+
+.home-hero__identity {
+  display: flex;
+  align-items: center;
+  gap: clamp(0.8rem, 2vw, 2rem);
+  margin-bottom: auto;
 }
 
 .home-hero h1 {
+  flex-shrink: 0;
   margin: 0;
   font-family: "Smythe", serif;
-  font-size: clamp(4.5rem, 11vw, 9rem);
+  font-size: clamp(1.8rem, 7vw, 4.5rem);
   font-weight: 400;
   line-height: 0.82;
   letter-spacing: 0.01em;
@@ -314,8 +321,10 @@ header.masthead {
 }
 
 .home-hero__tagline {
-  margin: 1.5rem 0 0;
-  font-size: clamp(1.7rem, 4vw, 3.2rem);
+  margin: 0;
+  padding-left: clamp(0.8rem, 2vw, 2rem);
+  border-left: 1px solid $accent;
+  font-size: clamp(0.9rem, 2.6vw, 1.75rem);
   font-weight: 700;
   line-height: 1.02;
 
@@ -325,18 +334,18 @@ header.masthead {
 }
 
 .home-hero__description {
-  max-width: 590px;
-  margin: 1.5rem 0 0;
-  color: rgba(242, 234, 220, 0.9);
-  font-size: clamp(1rem, 2vw, 1.25rem);
-  line-height: 1.65;
+  max-width: 46rem;
+  margin: 12rem 0 0;
+  font-size: clamp(0.95rem, 1.6vw, 1.15rem);
+  line-height: 1.45;
+  text-shadow: 0 1px 5px #000;
 }
 
 .home-hero__actions {
   display: flex;
   flex-wrap: wrap;
   gap: 0.8rem;
-  margin-top: 2rem;
+  margin-top: 1rem;
 }
 
 .home-main {
@@ -582,24 +591,22 @@ header.masthead {
 }
 
 .booking-hero {
-  display: flex;
-  align-items: flex-end;
-  min-height: 52vh;
-  padding:
-    clamp(6rem, 12vw, 10rem)
-    clamp(1.25rem, 7vw, 7rem)
-    clamp(3rem, 7vw, 6rem);
-  background:
-    linear-gradient(
-      90deg,
-      rgba(15, 13, 11, 0.96) 0%,
-      rgba(15, 13, 11, 0.76) 56%,
-      rgba(15, 13, 11, 0.32) 100%
-    ),
-    url("/assets/images/bob-running-hero.jpg") center 34% / cover no-repeat;
+  display: grid;
+  grid-template-columns: 1fr min(36vw, 32rem);
+  align-items: center;
+  gap: 4vw;
+  padding: 0 5vw;
+  background: #0f0d0b;
+}
+
+.booking-hero__photo {
+  display: block;
+  width: 100%;
+  height: auto;
 }
 
 .booking-hero__content {
+  padding: 3rem 0;
   width: min(760px, 100%);
 }
 
@@ -1016,7 +1023,7 @@ header.masthead {
     clamp(1.25rem, 7vw, 7rem)
     clamp(3rem, 7vw, 6rem);
   background-repeat: no-repeat;
-  background-position: center;
+  background-position: center 35%;
   background-size: cover;
 }
 
@@ -1027,7 +1034,7 @@ header.masthead {
 .about-hero h1 {
   margin: 0;
   font-family: "Smythe", serif;
-  font-size: clamp(4.5rem, 11vw, 9rem);
+  font-size: clamp(2.8rem, 7vw, 4.5rem);
   font-weight: 400;
   line-height: 0.82;
   text-shadow: 0 4px 24px rgba(0, 0, 0, 0.5);
@@ -1035,8 +1042,8 @@ header.masthead {
 }
 
 .about-hero__tagline {
-  margin: 1.5rem 0 0;
-  font-size: clamp(1.7rem, 4vw, 3.2rem);
+  margin: 0.6rem 0 0;
+  font-size: clamp(1.1rem, 3vw, 1.75rem);
   font-weight: 700;
   line-height: 1.05;
 
@@ -1147,17 +1154,6 @@ header.masthead {
     display: inline-block;
   }
 
-  .home-hero {
-    align-items: flex-end;
-    min-height: 78vh;
-    padding-top: 8rem;
-    background-position: 64% center;
-  }
-
-  .home-hero h1 {
-    font-size: clamp(4rem, 21vw, 6rem);
-  }
-
   .home-booking,
   .epk-contact,
   .about-cta {
@@ -1188,8 +1184,13 @@ header.masthead {
   }
 
   .booking-hero {
-    min-height: 62vh;
-    background-position: 62% center;
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .booking-hero__photo {
+    max-width: 26rem;
+    justify-self: center;
   }
 
   .booking-form .button {
