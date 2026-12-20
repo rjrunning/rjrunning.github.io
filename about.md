@@ -1,7 +1,7 @@
 ---
 title: About Bob Running
 layout: default
-description: Learn about Bob Running, a Northern Kentucky and Cincinnati solo artist performing outlaw country and Americana.
+description: Learn about Bob Running, a solo acoustic artist performing classic country, outlaw country, and Americana in Northern Kentucky and Cincinnati.
 permalink: /about.html
 ---
 
@@ -11,12 +11,11 @@ permalink: /about.html
     style="
       background-image:
         linear-gradient(
-          90deg,
-          rgba(15, 13, 11, 0.94) 0%,
-          rgba(15, 13, 11, 0.68) 52%,
-          rgba(15, 13, 11, 0.2) 100%
+          180deg,
+          transparent 45%,
+          rgba(15, 13, 11, 0.92) 100%
         ),
-        url('{{ "/assets/images/bob-running-hero.jpg" | relative_url }}');
+        url('{{ "/assets/images/Cover-Image.PNG" | relative_url }}');
     "
   >
     <div class="about-hero__content">
@@ -25,7 +24,7 @@ permalink: /about.html
       <h1>Bob Running</h1>
 
       <p class="about-hero__tagline">
-        Outlaw Country &amp; Americana
+        {{ site.data.artist.tagline }}
       </p>
     </div>
   </header>
@@ -35,13 +34,14 @@ permalink: /about.html
       <p class="section-kicker">The story</p>
 
       <h2>
-        Songs from everyday life.
+        Original songs. Everyday life.
       </h2>
     </div>
 
     <div class="about-story__body">
       <p class="about-story__lead">
-        I play outlaw country and Americana—a mix of my own songs and covers.
+        I play solo acoustic shows, mixing my own songs with covers of classic
+        country, outlaw country, and Americana tunes.
         I grew up in Central Florida and started playing guitar as a teenager,
         though I was making up songs in my head before I knew how to play.
         Northern Kentucky has been home for the past 30 years.
@@ -75,7 +75,7 @@ permalink: /about.html
       <p class="section-kicker">The sound</p>
 
       <h2>
-        Outlaw Country &amp; Americana
+        {{ site.data.artist.description }}
       </h2>
     </div>
 
@@ -83,7 +83,7 @@ permalink: /about.html
       <dl>
         <div>
           <dt>Based in</dt>
-          <dd>Northern Kentucky / Cincinnati</dd>
+          <dd>{{ site.data.artist.location }}</dd>
         </div>
 
         <div>
@@ -93,7 +93,7 @@ permalink: /about.html
 
         <div>
           <dt>Style</dt>
-          <dd>Outlaw country and Americana</dd>
+          <dd>Classic country, outlaw country, and Americana</dd>
         </div>
       </dl>
     </div>
@@ -101,13 +101,13 @@ permalink: /about.html
 
   <section class="about-cta">
     <div>
-      <p class="section-kicker">Live performance</p>
+      <p class="section-kicker">Now booking</p>
 
-      <h2>Bring outlaw country and Americana to your venue.</h2>
+      <h2>Bring classic acoustic country to your venue.</h2>
 
       <p>
         I’m available for taverns, breweries, restaurants, listening
-        rooms, festivals, songwriter showcases, and private events.
+        rooms, festivals, songwriter nights, and private events.
       </p>
     </div>
 
