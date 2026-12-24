@@ -1,4 +1,7 @@
 <nav class="navbar" aria-label="Primary navigation">
+  <a class="navbar__logo" href="{{ '/' | relative_url }}">
+    <img src="{{ '/assets/images/logo.png' | relative_url }}" alt="Bob Running home" width="1536" height="1024">
+  </a>
   {% for item in site.data.navigation %}
     <a
       href="{{ item.link | relative_url }}"

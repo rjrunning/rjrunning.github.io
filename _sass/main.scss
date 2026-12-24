@@ -76,12 +76,24 @@ a {
   position: sticky;
   top: 0;
   z-index: 1000;
-  overflow: hidden;
-  padding: 10px;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 6px 3vw;
   background: $nav-bg;
 
+  .navbar__logo {
+    padding: 0;
+    margin-right: 1rem;
+
+    img {
+      display: block;
+      width: 114px;
+      height: auto;
+    }
+  }
+
   a {
-    float: left;
     padding: 14px 16px;
     color: #ffffff;
     font-size: 16px;
@@ -284,7 +296,7 @@ header.masthead {
 
 .home-hero {
   display: flex;
-  min-height: max(34rem, calc(100svh - 58px));
+  min-height: max(34rem, calc(100svh - 88px));
   padding: clamp(1.25rem, 4vh, 3rem) clamp(1rem, 5vw, 6rem);
   background: center 43% / cover no-repeat;
 }
@@ -766,7 +778,7 @@ header.masthead {
 .epk-hero {
   display: flex;
   align-items: center;
-  min-height: calc(88vh - 58px);
+  min-height: calc(88vh - 88px);
   padding: clamp(5rem, 10vw, 9rem) clamp(1.25rem, 7vw, 7rem);
   background-repeat: no-repeat;
   background-position: center;
@@ -1149,9 +1161,27 @@ header.masthead {
 /* ---------- Responsive ---------- */
 
 @media (max-width: $mobile-breakpoint) {
-  .navbar a {
-    float: none;
-    display: inline-block;
+  .home-hero {
+    min-height: max(34rem, calc(100svh - 116px));
+  }
+
+  .navbar {
+    justify-content: center;
+    padding-inline: 0;
+
+    .navbar__logo {
+      margin: 0;
+      width: 100%;
+      img {
+        width: 96px;
+        margin: auto;
+      }
+    }
+
+    a {
+      padding: 10px 2vw;
+      font-size: clamp(12px, 3.5vw, 16px);
+    }
   }
 
   .home-booking,
