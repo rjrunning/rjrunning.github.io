@@ -84,31 +84,20 @@ permalink: /epk/
 
   </section>
 
-  <section
-    id="video"
-    class="epk-section epk-feature epk-feature--alternate"
-    aria-labelledby="epk-video-title"
-  >
-    <div class="epk-section__heading">
-      <p class="section-kicker">Solo acoustic performance</p>
-    </div>
-
-    <div class="epk-video-card">
-      <div class="epk-video-card__copy">
-        
-        {% include highlight-video.html %}
-        
-      </div>
-    </div>
-  </section>
-
-  <section class="epk-section epk-live" aria-labelledby="epk-live-title">
+  <section id="video" class="epk-section epk-live epk-feature--alternate" aria-labelledby="epk-live-title">
     <div>
       <p class="section-kicker">The live show</p>
       <h2 id="epk-live-title">
         Solo acoustic.<br>
         Originals and covers.
       </h2>
+      <video class="epk-live__video" controls playsinline preload="none"
+             aria-label="Bob Running live on vocals and acoustic guitar, 49 seconds"
+             width="720" height="1280"
+             poster="{{ '/assets/images/bob-live.jpg' | relative_url }}"
+             src="{{ '/assets/videos/bob-live.mp4' | relative_url }}">
+        <a href="{{ '/assets/videos/bob-live.mp4' | relative_url }}">Watch Bob Running live</a>
+      </video>
     </div>
 
     <div class="epk-live__details">
